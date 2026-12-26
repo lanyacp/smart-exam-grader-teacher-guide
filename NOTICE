@@ -1,29 +1,12 @@
 NOTICE
-======
 
-本项目（smart-exam-grader-teacher-guide）中的使用教程与配套辅助工具，基于以下开源项目整理与编写：
+This product is based on SmartExamGrader (version 2.9.0), licensed under the Apache License, Version 2.0.
+Original project repository: https://gitee.com/luzzzzzz/smart-exam-grader
+Apache License 2.0 full text is included in the LICENSE file.
 
-- 原项目名称：SmartExamGrader（答题卡智能识别批改系统）
-- 原项目作者 / 维护者：luzzzzzz（Gitee）
-- 原项目官方仓库：https://gitee.com/luzzzzzz/smart-exam-grader
-- 核对参考的软件版本：SmartExamGrader v2.9.0（在线安装版，包内构建日期 2026-12-17）及 v1.0.0 便携版部分说明
-- 原项目开源协议：Apache License, Version 2.0（http://www.apache.org/licenses/LICENSE-2.0）
+Modifications made to this version (summary):
+1. Optimized install/start scripts: Python 3.12/3.13 compatibility, China mirrors, default runtime and cache locations on D: drive (D:\SmartExamGraderRuntime\venvs and D:\SmartExamGraderRuntime\cache), including PaddleOCR model cache via PADDLE_PDX_CACHE_HOME.
+2. Added scan_sort_helper.py and the menu entry "扫描图一键排序编号" for sorting and renumbering scanned answer sheets without modifying original images.
+3. Cleaned residual bundled answer-key configurations and removed non-essential documents and tutorial files from the package.
 
-修改与整理范围说明（依据 Apache-2.0 第 4(b) 条进行说明）：
-1. 本仓库未修改、未重新分发 SmartExamGrader 的原软件源代码与可执行程序；软件下载请前往上方原项目官方仓库。
-2. 本仓库新增的原创内容：面向一线教师的《教师使用教程（零基础优化版）》（含混合答题卡分场景操作方案、踩坑纠正、主观题打分指引）、《一线教学场景优化建议方案》（供原软件后续改进参考，均标注为未上线的规划建议）、以及自编写的「扫描卷自动编号复制」辅助脚本（tools 目录）。
-3. 原项目采用的 Apache-2.0 许可证全文已原样保留在本仓库根目录 LICENSE 文件中。本仓库教程文字与自编辅助脚本亦按 Apache License 2.0 协议授权发布。
-
-第三方声明：本仓库为独立的教师教程与使用优化资料仓库，与 SmartExamGrader 原作者无隶属关系；原软件版权归原作者所有。
-
-补充说明（2026-12-26，新增「一线教师优化版」安装包 Release）：
-本仓库 Release（tag v1.0.0-teacher）附带分发的 SmartExamGrader_Teacher_Optimized_v1.0.zip
-基于上游 v2.9.0 原安装包制作，包含对上游软件的少量修改，具体为：
-1. 新增 app/scan_sort_helper.py（扫描图排序编号窗口，纯新增模块）。
-2. 修改 app/enhanced_answer_card_gui_stats.py 菜单定义部分：工具菜单新增排序编号工具入口，
-   帮助菜单新增打开包内 HTML 图文教程入口；未改动任何判分、OCR、统计逻辑。
-3. 修改 answer_card_stable_bootstrap.py：新增 _ensure_console_streams()，支持 pythonw 无控制台启动时写日志。
-4. 新增根目录「双击1-安装运行环境(优化版).bat」「双击2-启动系统(优化版).bat」、
-   「新手图文使用教程.html」「优化说明_先看这里.txt」。
-5. 清空了原包 app/answer_keys/ 下 59 个未随包附带模板底图的私有历史方案 JSON。
-安装包内同样原样包含上游 LICENSE 文件，并附带独立的 NOTICE 文件逐条声明上述修改。
+All copyright notices in source files and the Apache-2.0 license terms are retained as required.
