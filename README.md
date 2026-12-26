@@ -3,16 +3,16 @@
 > 本仓库面向第一次接触 SmartExamGrader 的中小学、中职一线老师，提供**零基础优化教程、配套工具**，并发布了基于上游 v2.9.0 实机优化打包的 **「一线教师优化版」软件安装包**。
 > 所有软件内改动均在 `docs/软件优化改动说明.md` 和 `NOTICE` 中如实列明；**不是上游官方安装包**，原软件版权归原项目作者所有。
 
-## 📦 优化版软件下载（基于上游 v2.9.0 优化打包，12.65 MB）
+## 📦 优化版软件下载（基于上游 v2.9.0 优化打包，19.87 MB）
 
 - **Gitee 发行页（国内访问快，推荐）**：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
   - 安装包直链：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/download/v1.0.0-teacher/SmartExamGrader_Teacher_Optimized_v1.0.zip>
 - **GitHub Release（备用）**：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
   - 安装包直链：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/download/v1.0.0-teacher/SmartExamGrader_Teacher_Optimized_v1.0.zip>
 - 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`
-- SHA-256：`117c431dea297380b3ec51b34bcb3f38bb6d3411730a1dc07635fb901a8f80e9`
+- SHA-256：`4499a4fa4d60cdfa8a6a50a5fad552de41d2118e18fb05059987531e0afc0be1`
 
-**三步上手**：① 右键「全部解压」到 D 盘或桌面 → ② 双击包内 `双击1-安装运行环境(优化版).bat`（只装一次，兼容 Python 3.12/3.13）→ ③ 以后每次上课双击 `双击2-启动系统(优化版).bat`（无黑窗启动）。
+**三步上手**：① 右键「全部解压」到 D 盘或桌面 → ② 双击包内 `双击1-安装运行环境(优化版).bat`（只装一次，兼容 Python 3.12/3.13；**运行环境、pip 缓存与 OCR 模型缓存默认自动放到 D 盘** `D:\SmartExamGraderRuntime`，不占 C 盘，无 D 盘自动回退）→ ③ 以后每次上课双击 `双击2-启动系统(优化版).bat`（无黑窗启动）。
 > ⚠️ 使用优化版时请不要点击软件内的「在线更新」，否则会被上游官方包覆盖新增的优化菜单与脚本。
 
 ## 一、基于什么项目优化来的？（来源与开源协议说明）
@@ -41,7 +41,7 @@
 
 | 文件 / 目录 | 内容 | 适合谁看 / 用 |
 | --- | --- | --- |
-| 优化版软件安装包（见上方下载链接） | 含 Python 3.12/3.13 兼容安装脚本、无黑窗启动脚本、软件内排序编号小工具、内置离线图文教程、已清理残留私有答案方案 | 想直接下载安装使用的老师 |
+| 优化版软件安装包（见上方下载链接） | 含 Python 3.12/3.13 兼容安装脚本（运行环境与缓存默认 D 盘）、无黑窗启动脚本、软件内排序编号小工具、内置离线图文教程、已清理残留私有答案方案 | 想直接下载安装使用的老师 |
 | `docs/软件优化改动说明.md` | 优化版安装包相对上游 v2.9.0 的逐文件改动清单与审计方法 | 想核对软件改了什么的人 |
 | `docs/教师使用教程（零基础优化版）.md` | 完整教师教程（下载、安装、建模板、每次 4 步、大题打分、导出避坑、双面混合答题卡、常见问题、附录） | **一线老师主要读这一份** |
 | `docs/一线教学场景优化建议方案.md` | 针对一线教学场景整理的**软件功能优化建议**（供原软件作者或后续开发者参考） | 想了解后续改进方向的人 |
