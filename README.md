@@ -9,8 +9,8 @@
 - **Gitee Release（国内推荐）**：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
   - 直链：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/download/v1.0.0-teacher/SmartExamGrader_Teacher_Optimized_v1.0.zip>
 - **GitHub Release（备用）**：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
-- 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`（大小 13,131,799 字节，约 12.52 MB）
-- SHA-256：`e7e6ccc1153eceb62fa1a1a3f727901bbb401d3f9be464d658e07f3e2a0fef3b`
+- 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`（大小 12,518,104 字节，约 11.94 MB）
+- SHA-256：`bed0fccd6a5740a6237e3fbad10bc090fcff22c1d262a8eb5100809fac2b057c`
 
 也可以通过**微信公众号后台回复「自动批改」**获取安装包与配套使用教程。
 
