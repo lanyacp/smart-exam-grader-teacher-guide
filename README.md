@@ -10,7 +10,7 @@
 - **GitHub Release（备用）**：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
   - 安装包直链：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/download/v1.0.0-teacher/SmartExamGrader_Teacher_Optimized_v1.0.zip>
 - 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`
-- SHA-256：`68d741febf42afd5be13ec791633d8cbd4e4ab1f68fc8d7344bda46135c75d79`
+- SHA-256：`117c431dea297380b3ec51b34bcb3f38bb6d3411730a1dc07635fb901a8f80e9`
 
 **三步上手**：① 右键「全部解压」到 D 盘或桌面 → ② 双击包内 `双击1-安装运行环境(优化版).bat`（只装一次，兼容 Python 3.12/3.13）→ ③ 以后每次上课双击 `双击2-启动系统(优化版).bat`（无黑窗启动）。
 > ⚠️ 使用优化版时请不要点击软件内的「在线更新」，否则会被上游官方包覆盖新增的优化菜单与脚本。
