@@ -9,8 +9,8 @@
 - **Gitee Release（国内推荐）**：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
   - 直链：<https://gitee.com/lanyacp/smart-exam-grader-teacher-guide/releases/download/v1.0.0-teacher/SmartExamGrader_Teacher_Optimized_v1.0.zip>
 - **GitHub Release（备用）**：<https://github.com/lanyacp/smart-exam-grader-teacher-guide/releases/tag/v1.0.0-teacher>
-- 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`（大小 12,518,104 字节，约 11.94 MB）
-- SHA-256：`bed0fccd6a5740a6237e3fbad10bc090fcff22c1d262a8eb5100809fac2b057c`
+- 文件名：`SmartExamGrader_Teacher_Optimized_v1.0.zip`（大小 12,529,840 字节，约 11.95 MB）
+- SHA-256：`f1d78b5c75d534320a216c49ab46b921f30e4251e1f0046c01420a89e6e5422b`
 
 也可以通过**微信公众号后台回复「自动批改」**获取安装包与配套使用教程。
 
@@ -21,6 +21,7 @@
 3. **无黑窗启动、防多开**：`双击2-启动系统(优化版).bat` 用 pythonw 启动，日志写入 `logs/app_runtime.log`，重复双击不会多开。
 4. **清理原包残留与无关文件**：清掉原包残留的 59 套私有答案方案（避免文件夹撞名报错），清理多余文档与教程文件，只保留软件本体与开源协议文件。
 5. **内置扫描图一键排序小工具**：「工具 → 🧰 扫描图一键排序编号」按数字顺序复制编号，不改原图（`tools/` 目录同时提供独立脚本版）。
+6. **新增可选「大模型批改助手」（默认不填 Key 纯本地模式完全不变）**：在「设置 → 🤖 大模型批改助手」或「批改 → 大模型看图批改」里选好服务商、粘贴一次 API Key 即可（可自动同步填空/实验与计算大题两套接口，无需配两遍），内置按采分点给部分分、文科简答语义给分、数学物理按步骤给部分分等科目模板；「大模型结果审核」窗口新增「✅ 一键采纳建议分」按钮，支持一键采纳高置信建议（自动跳过存疑退回人工项与老师已改草稿），分数仍由老师审核把关。
 
 ## 三步安装使用
 
